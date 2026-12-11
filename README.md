@@ -43,8 +43,6 @@ In prior work, the evaluation metrics were computed in a non-standard way, i.e.,
   <img src="fig/results2_CRC.png" width="100%">
 </p>
 
-Errata: The order of results in Figure 8 was pasted incorrectly. The current sequence EAC, PECPM, STRAP should be corrected to PECPM, STRAP, EAC.
-
 # 🔗 Acknowledgement
 We greatly appreciate the following GitHub repositories for their valuable code, data, and contributions.
 - [EAC](https://github.com/Onedean/EAC)
